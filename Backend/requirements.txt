@@ -1,0 +1,5 @@
+Flask
+Flask-Cors
+openai
+sympy
+ollama
